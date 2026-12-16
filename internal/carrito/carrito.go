@@ -11,7 +11,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
 )
 
 // ivaPorcentaje es el Impuesto al Valor Agregado vigente que se aplica sobre

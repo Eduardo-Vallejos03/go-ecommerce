@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/aplicacion"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/aplicacion"
 )
 
 func servidorTienda(t *testing.T) string {

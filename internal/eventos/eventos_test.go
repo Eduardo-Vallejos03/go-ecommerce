@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/eventos"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/eventos"
 )
 
 // grabador es un suscriptor de prueba que guarda los eventos recibidos.

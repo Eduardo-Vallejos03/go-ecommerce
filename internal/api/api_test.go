@@ -18,8 +18,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/api"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/aplicacion"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/api"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/aplicacion"
 )
 
 // cliente es un ayudante para hacer solicitudes al servidor de prueba.

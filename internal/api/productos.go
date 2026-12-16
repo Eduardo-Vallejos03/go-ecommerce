@@ -5,7 +5,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
 )
 
 // listarProductos atiende GET /api/productos[?categoria=Ropa].

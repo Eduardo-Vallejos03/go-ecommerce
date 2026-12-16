@@ -15,7 +15,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
 )
 
 // Errores centinela del paquete ordenes, detectables con errors.Is (el

@@ -14,11 +14,11 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/api"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/eventos"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/tienda"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/web"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/api"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/eventos"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/tienda"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/web"
 )
 
 // Config agrupa los parámetros configurables de la aplicación. Los valores

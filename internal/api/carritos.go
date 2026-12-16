@@ -5,8 +5,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/ordenes"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/ordenes"
 )
 
 // crearCarrito atiende POST /api/carritos: abre un carrito vacío y retorna

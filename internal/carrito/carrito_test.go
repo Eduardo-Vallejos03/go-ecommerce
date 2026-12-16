@@ -5,8 +5,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
 )
 
 func nuevoProducto(t *testing.T, nombre string, precio float64, stock int) *catalogo.Producto {

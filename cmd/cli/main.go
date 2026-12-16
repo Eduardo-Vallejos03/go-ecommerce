@@ -14,10 +14,10 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/ordenes"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/tienda"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/ordenes"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/tienda"
 )
 
 // Mostrable es la interfaz que deben cumplir los tipos que se pueden

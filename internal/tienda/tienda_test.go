@@ -6,11 +6,11 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/eventos"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/ordenes"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/tienda"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/eventos"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/ordenes"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/tienda"
 )
 
 // publicadorFalso implementa eventos.Publicador guardando los eventos en

@@ -8,9 +8,9 @@ import (
 	"log"
 	"net/http"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/ordenes"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/tienda"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/ordenes"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/tienda"
 )
 
 // tamanoMaximoCuerpo limita el cuerpo de las solicitudes a 1 MB para que un

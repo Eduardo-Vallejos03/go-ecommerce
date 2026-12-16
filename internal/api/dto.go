@@ -3,9 +3,9 @@ package api
 import (
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/carrito"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/ordenes"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/carrito"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/ordenes"
 )
 
 // Los DTOs (Data Transfer Objects) definen la forma exacta del JSON que

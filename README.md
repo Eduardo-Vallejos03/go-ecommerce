@@ -56,7 +56,7 @@ Tienda en línea con **interfaz web, 15 servicios web REST en JSON, consola (CLI
 ## Arquitectura
 
 ```
-ecommerce-go/
+go-ecommerce/
 ├── cmd/
 │   ├── server/        servidor web (interfaz + API) con apagado ordenado
 │   ├── cli/           interfaz de consola
@@ -195,8 +195,8 @@ Los ingresos por categoría suman los subtotales de las líneas, sin descuento n
 Requisito: **Go 1.27** o superior (`go.mod` declara 1.27.4). La única dependencia externa es `github.com/google/uuid`, que se descarga sola.
 
 ```bash
-git clone https://github.com/Eduardo-Vallejos03/ecommerce-go.git
-cd ecommerce-go
+git clone https://github.com/Eduardo-Vallejos03/go-ecommerce.git
+cd go-ecommerce
 
 go run ./cmd/server                 # interfaz en http://localhost:8080 y API en /api/...
 go run ./cmd/server -addr :9000     # en otro puerto

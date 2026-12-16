@@ -26,7 +26,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/aplicacion"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/aplicacion"
 )
 
 func main() {

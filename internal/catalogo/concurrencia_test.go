@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
 )
 
 // 100 goroutines descuentan 1 unidad de un producto con stock 50: deben

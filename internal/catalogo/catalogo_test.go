@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/catalogo"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/catalogo"
 )
 
 // nuevoProducto es un ayudante que crea un producto válido o detiene la

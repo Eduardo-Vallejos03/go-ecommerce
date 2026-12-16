@@ -1,4 +1,4 @@
-module github.com/Eduardo-Vallejos03/ecommerce-go
+module github.com/Eduardo-Vallejos03/go-ecommerce
 
 go 1.27.4
 

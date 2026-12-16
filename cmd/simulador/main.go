@@ -22,8 +22,8 @@ import (
 	"os"
 	"os/signal"
 
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/aplicacion"
-	"github.com/Eduardo-Vallejos03/ecommerce-go/internal/simulador"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/aplicacion"
+	"github.com/Eduardo-Vallejos03/go-ecommerce/internal/simulador"
 )
 
 func main() {
